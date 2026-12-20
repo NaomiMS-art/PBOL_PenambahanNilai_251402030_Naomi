@@ -4,7 +4,7 @@ import java.text.DecimalFormat;
 import java.text.DecimalFormatSymbols;
 
 // Class utama buat program penghitung tarif parkir kampus Pak Joko
-public class Soal3 {
+public class Soal3RNM {
     // Tarif dasar untuk jam pertama parkir
     private static final int TARIF_JAM_AWAL = 3000;
     // Tarif tambahan buat tiap jam setelah jam pertama

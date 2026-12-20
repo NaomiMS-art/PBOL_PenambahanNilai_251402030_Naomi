@@ -6,7 +6,7 @@ import java.text.DecimalFormatSymbols;
 import java.util.Scanner;
 
 // Class utama buat program kasir Warung Kopi Bu Sari
-public class Soal1 {
+public class Soal1RNM {
     // Simpan harga kopi jadi konstanta biar gak hardcode di rumus
     private static final int TARIF_KOPI = 5000;
     // Simpan harga teh jadi konstanta supaya gampang diubah kalau harga naik
@@ -22,7 +22,7 @@ public class Soal1 {
     private int pesananTeh;
 
     // Constructor buat masukin jumlah pesanan kopi dan teh ke objek transaksi
-    public Soal1(int pesananKopi, int pesananTeh) {
+    public Soal1RNM(int pesananKopi, int pesananTeh) {
         // Isi atribut pesananKopi pakai nilai dari parameter
         this.pesananKopi = pesananKopi;
         // Isi atribut pesananTeh pakai nilai dari parameter
@@ -137,7 +137,7 @@ public class Soal1 {
         int teh = inputJumlahValid(scanner, "Jumlah teh");
 
         // Buat objek transaksi baru pakai data pesanan yang sudah diinput
-        Soal1 transaksi = new Soal1(kopi, teh);
+        Soal1RNM transaksi = new Soal1RNM(kopi, teh);
         // Panggil method cetakStruk buat proses hitung dan tampilkan hasil
         transaksi.cetakStruk();
 

@@ -2,14 +2,14 @@
 import java.util.Arrays;
 
 // Class utama buat ngolah dan ngecek kelulusan nilai kuis Andi
-public class Soal2 {
+public class Soal2RNM {
     // Batas minimal rata-rata supaya dianggap lulus
     private static final double KKM = 70.0;
     // Array buat nyimpen kumpulan nilai kuis milik objek ini
     private final int[] daftarNilai;
 
     // Constructor buat nerima array nilai kuis saat objek dibuat
-    public Soal2(int[] daftarNilai) {
+    public Soal2RNM(int[] daftarNilai) {
         // Simpan array nilai ke atribut class
         this.daftarNilai = daftarNilai;
     }
@@ -96,8 +96,8 @@ public class Soal2 {
     public static void main(String[] args) {
         // Simpan kelima nilai kuis Andi ke dalam array
         int[] nilaiKuisAndi = {70, 85, 90, 60, 75};
-        // Buat objek Soal2 dengan data nilai kuis Andi
-        Soal2 laporan = new Soal2(nilaiKuisAndi);
+        // Buat objek Soal2RNM dengan data nilai kuis Andi
+        Soal2RNM laporan = new Soal2RNM(nilaiKuisAndi);
         // Jalankan evaluasi dan tampilkan hasilnya ke layar
         laporan.tampilkanEvaluasi();
     }
