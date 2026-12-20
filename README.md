@@ -1,6 +1,6 @@
 # Praktikum PBOL — Pertemuan Penambahan Nilai
 
-- **Nama** : Naomi
+- **Nama** : Rodotua Naomi Mutiara Simamora
 - **NIM**  : 251402030
 
 Repository ini berisi tiga program Java untuk tugas penambahan nilai Praktikum Pemrograman Berorientasi Objek Lanjutan (PBOL). Setiap baris kode sudah dilengkapi komentar singkat yang menjelaskan logikanya.
